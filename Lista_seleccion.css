@@ -1,0 +1,52 @@
+
+
+* {
+	margin: 0;
+	padding: 0; 
+	}
+	
+	
+#contenedora
+			{
+				background-color:SALMON;
+				width: 100%; 
+				height: 100%;
+				padding: 5px;
+			}
+			
+
+#Lista_peliculas
+			{
+				background-color:7C7C7C;
+				
+				margin-left: auto;
+				margin-right:auto;
+				
+				width: 95%;
+				height: 80%;
+				padding: 20px;
+			}
+			
+			
+#pie_pagina
+		{
+			padding: 20px;
+			color: #fff;
+			background-color: #becdfe;
+			margin-top: 5px;
+			margin-right: auto;
+			margin-left: auto;
+			border: 1px solid #000;
+			width:95%;
+		}
+
+
+
+
+
+
+img
+	{ width: 203; height:300; border: 2px solid red; margin:10px; padding: 1}
+	
+td
+	{width:150;text-align:center; font-style: italic}

@@ -1,0 +1,110 @@
+﻿/*  inicializacion de margenes utilizando el selector universal "*" */
+
+* {
+	margin: 0;
+	padding: 0; 
+	}
+	
+	/* la contendora abarca todo el total de la pantalla*/
+	#contenedor
+	{
+	background-color:7C7C7C;
+	width: 100%;
+	/*padding-top:5px;
+	padding-bottom: 5px; /* le da margen interior dentro de la capa*/
+	padding: 5px;
+	}
+	
+	
+	
+	#portada_datos
+	{
+		clear:left; /*evita que la capa cabecera se corra o flote sobre otras capas*/
+		/*float: rigth; */ 
+		margin-top:5px;  /* margenes entre la capa y lo de afuera*/
+		margin-right: auto;
+		margin-left: auto; /*acomoda al ancho automaticamente*/
+		padding: 5px;
+		background-color: 313131;
+		
+		border: 1px solid #000; /* en vez de solid pueden probar con dashed, dotted */
+		width:95% ;
+		height: 330px;
+		
+	}
+	
+	#sinopsis
+	{
+		
+		float: left;
+		/*width: 170px; /*ancho de la capa*/
+		height: 400px; /*le da un alto definido a la capa*/
+		padding: 5px 10px 5px 10px;
+		margin-top: 5px;
+		margin-bottom: 5px;
+		margin-left: 26px;
+		background-color: 313131;
+		border: 1px solid #000;
+		width: 45%;
+		color:ffffff;
+		text-align: justify
+		
+	}
+	
+	#trailer
+	{
+	
+	clear:right;
+		margin-top: 5px;
+		padding: 5px;
+		background-color: 313131;
+		border: 1px solid #000;
+		width: 48%;
+		margin-left: 49%;
+		margin-right: 32px;
+		height: 400px;
+		color:ffffff
+	}
+	
+	#pelicula
+	{
+	clear:right;
+		margin-left: 26px;/* para sobrepasar a columna1*/
+		margin-right: 5px;
+		margin-top: 5px;
+		padding: 5px;
+		background-color: 313131;
+		border: 1px solid #000;
+		width: 95%;
+		color:ffffff
+	}
+	
+	#pie_pagina
+	{
+		padding: 10px;
+		color: #fff;
+		background-color: #becdfe;
+		clear: left;/* evita que la capa flote*/
+		margin-top: 5px;
+		margin-right: auto;
+		margin-left: auto;
+		border: 1px solid #000;
+		width:94.3%
+	}
+	
+	h1{ text-align: center; font-family: verdana;}
+	
+	img
+			{ width: 203; height:300; border: 2px solid red; margin:10px; padding: 1; float: left}
+				/*padding deja un espacio en blanco dentro de los marcos margin deja espacio entre imagenes*/
+
+		
+		
+		
+		
+		
+		
+		
+		
+	
+	

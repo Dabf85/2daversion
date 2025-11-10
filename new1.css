@@ -1,0 +1,152 @@
+
+#contenedor {
+	font-size:15;
+	border:black 5px solid;
+	text-align:center;
+	background-color:black;
+	width:1230px;
+	margin-left:auto;
+	margin-right:auto;
+	padding-bottom:10px;
+	}
+	
+#banner{
+
+	border:black 5px solid;
+	text-align:center;
+	background-color:SALMON;
+	width:1200px;
+	margin-left:auto;
+	margin-right:auto;
+	padding-bottom:10px;
+	}
+#cabecera{
+	border:black 5px solid;
+	text-align:center;
+	background-color:SALMON;
+	width:1200px;
+	margin-left:auto;
+	margin-right:auto;
+	padding-bottom:10px;
+	}
+	#quienessomos{
+	font-size:26;
+	border:black 5px solid;
+	text-align:center;
+	background-color:SALMON;
+	width:700px;
+	margin-left:auto;
+	margin-right:auto;
+	padding-bottom:10px;
+	}
+	#creditos{
+	font-size:26;
+	border:black 5px solid;
+	text-align:center;
+	background-color:SALMON;
+	width:700px;
+	margin-left:auto;
+	margin-right:auto;
+	padding-bottom:10px;
+	}
+	#contacto{
+	font-size:26;
+	border:black 5px solid;
+	text-align:center;
+	background-color:SALMON;
+	width:700px;
+	margin-left:auto;
+	margin-right:auto;
+	padding-bottom:10px;
+	}
+	#heters {
+	font-size:15;
+	border:black 5px solid;
+	text-align:center;
+	background-color:black;
+	width:930px;
+	margin-left:auto;
+	margin-right:auto;
+	padding-bottom:10px;
+	}
+	#menu{
+	border:red 5px dotted;
+	text-align:center;
+	background-color:cyan;
+	width:1100px;
+	margin-left:auto;
+	margin-right:auto;
+	padding-bottom:60px;
+	}
+	#info{
+	margin-top:10px;
+	border:black 5px solid;
+	background-color:ORANGE;
+	width:1200px;
+	margin-left:auto;
+	margin-right:auto;
+	}	
+	#pie{
+	margin-top:10;
+	border:black 5px solid;
+	background-color:CRIMSON;
+	width:1200px;
+	margin-left:auto;
+	margin-right:auto;
+	}
+td{width:200;}
+body{background-color:PINK;font-size:15}
+h1{font-style:italic; text-align: center}
+h3{font-style:italic;}	
+
+
+ul, ol {
+	list-style:none
+	}
+ol nav li a {
+	display:flex;
+	flex-direction:row
+	}
+
+.nav li a {
+	background-color:black;
+	color:LIGHTSALMON;
+	text-decoration:none;
+	padding:10px 12px;
+	display:block;
+	border:2px solid red;
+	width:200px;
+	height:10px;
+	margin-left:15;
+	margin-right:15;
+				}
+
+.nav > li {
+	float:left;
+	
+	}
+.nav  li a:hover {
+	background-color:orange;
+	color:red
+	}
+	
+.nav  li ol {
+	display:none;
+	position:absolute;
+	min-width:50px;
+	width:200px
+	
+	}
+.nav  li:hover >ol {
+	display:block;
+	}
+	
+	
+
+.nav  li ol li {
+	right:0x;
+	top:0px;
+	margin-left:-40
+	
+	}
+
